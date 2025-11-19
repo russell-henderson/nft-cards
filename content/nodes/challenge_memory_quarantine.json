@@ -1,0 +1,48 @@
+{
+  "node_id": "challenge_memory_quarantine",
+  "type": "challenge",
+  "title": "Memory Quarantine",
+  "description": "You encounter a memory quarantine node that refuses to open without trading part of your own Archivist's memory. The system demands a sacrifice: a minor trait or fragment of your identity in exchange for access to locked archives.",
+  "encounter_tags": [
+    "subnet",
+    "memory",
+    "risk-high",
+    "turning-point",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "bypass_quarantine",
+      "label": "Use Glitch Control to bypass the quarantine safely without sacrificing memory.",
+      "requires_stats": ["glitch_control"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["glitch_control"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You find a flaw in the quarantine's security protocols and slip through without paying the price. The locked archives open to you, revealing critical data about the Spire's final hours.",
+        "partial_success": "You bypass most of the quarantine but trigger a partial lockout. You gain access to some archives, but the most sensitive files remain sealed behind additional layers.",
+        "failure": "The quarantine's defenses are too strong, and your bypass attempt fails. The system locks down further, and you must either pay the price or find another way forward."
+      }
+    },
+    {
+      "choice_id": "sacrifice_trait",
+      "label": "Use Resolve to decide whether to sacrifice a minor trait for access.",
+      "requires_stats": ["resolve"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["resolve"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You make the difficult choice to trade a minor memory fragment. The quarantine opens, and you gain full access to the archives. The sacrifice is real but necessary, and you mark the loss in your records.",
+        "partial_success": "You offer a partial fragment, and the quarantine grants limited access. You can see some of the locked archives, but the most valuable data remains behind the full price.",
+        "failure": "You hesitate too long, and the quarantine system times out. The opportunity passes, and the archives remain locked. You must find another path or return later with a clearer decision."
+      }
+    }
+  ]
+}
+

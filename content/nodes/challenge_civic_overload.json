@@ -1,0 +1,48 @@
+{
+  "node_id": "challenge_civic_overload",
+  "type": "challenge",
+  "title": "Civic Overload",
+  "description": "Civic sensors begin to echo the corrupted signal back at you, creating feedback loops that risk overloading your Archivist's processing core. Each echo amplifies the distortion, threatening to desynchronize your connection to the Archive.",
+  "encounter_tags": [
+    "subnet",
+    "signal",
+    "risk-med",
+    "rising",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "isolate_pattern",
+      "label": "Use Focus to isolate the original signal pattern from the echoes.",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["focus"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You filter out the echo layers and lock onto the core signal pattern. The original broadcast emerges clean, revealing its true structure before the corruption spread.",
+        "partial_success": "You manage to separate most of the echoes from the original, but some distortion remains. The signal is usable but not pristine, and you note the interference pattern for future reference.",
+        "failure": "The echoes overwhelm your filters and merge into a chaotic wall of noise. You lose the original signal entirely and must find another path through the civic network."
+      }
+    },
+    {
+      "choice_id": "dampen_feedback",
+      "label": "Use Glitch Control to dampen the feedback loops before they cascade.",
+      "requires_stats": ["glitch_control"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["glitch_control"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You stabilize the feedback loops and prevent them from cascading. The civic sensors quiet down, and you gain a moment of clarity to map the network's response to the Spire signal.",
+        "partial_success": "You reduce the feedback but cannot stop it completely. The loops continue at a lower intensity, allowing you to proceed but with constant background interference.",
+        "failure": "The feedback loops accelerate beyond your control and trigger a protective shutdown. You are forced to disconnect from the civic network, losing access to valuable infrastructure logs."
+      }
+    }
+  ]
+}
+

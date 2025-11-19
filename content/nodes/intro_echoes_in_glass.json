@@ -1,0 +1,64 @@
+{
+  "node_id": "intro_echoes_in_glass",
+  "type": "story",
+  "title": "Echoes in Glass",
+  "description": "You pivot into mirrored shop cameras across the Neon District, watching citizens as the Spire flickers above them. Reflections in fractured glass catch tiny details the main feeds miss, each pane holding a different angle on the same anxious moment.",
+  "encounter_tags": [
+    "neon-district",
+    "memory",
+    "risk-low",
+    "intro",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "follow_family",
+      "label": "Track a single family as they move through the streets under the Spire.",
+      "requires_stats": ["resolve"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "easy",
+        "primary_stats": ["resolve"],
+        "risk": "low"
+      },
+      "results": {
+        "success": "You follow the family from storefront to transit stop, watching their faces shift from curiosity to fear as the sky brightens. Their routine becomes a clear emotional thread that humanizes the timeline you are reconstructing.",
+        "partial_success": "You keep hold of the family in most cameras, but lose them at a crowded intersection. Their reactions are clipped, yet you retain enough to show how the signal felt at street level.",
+        "failure": "You lose the family almost immediately in the glare and crowd noise. Their story dissolves into anonymous silhouettes, leaving only impersonal stats to mark the growing unease."
+      }
+    },
+    {
+      "choice_id": "scan_crowds",
+      "label": "Scan crowd reactions across dozens of reflections at once.",
+      "requires_stats": ["focus", "link_capacity"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["focus", "link_capacity"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You fan your attention across dozens of mirrored views, charting facial tension and movement patterns as the Spire flares. A clear moment emerges where the crowd shifts from fascination to instinctive flight.",
+        "partial_success": "You capture broad patterns in the crowd but lose fine detail. The data shows a clear spike in agitation, yet individual stories blur together into a single line on a graph.",
+        "failure": "The sheer number of feeds overwhelms your perception and desynchronizes your focus. The crowd becomes a static storm of pixels, and your logs record only noise and dropped frames."
+      }
+    },
+    {
+      "choice_id": "inspect_devices",
+      "label": "Look for personal devices that react differently to the Spire flicker.",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "easy",
+        "primary_stats": ["focus"],
+        "risk": "low"
+      },
+      "results": {
+        "success": "You zoom into screens and headsets reflected in store windows and see some devices glitch before the sky does. A handful of units show the corrupted pattern early, hinting that the signal reached the city through private channels first.",
+        "partial_success": "You spot a few devices flickering out of sync with the sky, but cannot confirm whether the glitch is signal related or simple hardware failure. You still flag these models as suspicious endpoints.",
+        "failure": "Every device you inspect appears to fail in its own way. Without a stable reference, you log the anomalies as inconclusive noise and risk overlooking the real point of entry."
+      }
+    }
+  ]
+}
+

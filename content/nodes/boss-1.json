@@ -1,0 +1,52 @@
+{
+  "node_id": "shard-heart-7",
+  "type": "boss",
+  "title": "Shard Heart",
+  "description": "At the center of the shard, a knot of code and memory pulses with unstable light. Threads of past events curl outward, seeking anchors.",
+  "encounter_tags": ["boss", "glitch", "memory"],
+  "choices": [
+    {
+      "choice_id": "stabilize-core",
+      "label": "Stabilize the heart and preserve the shard",
+      "requires_stats": ["focus", "glitch_control"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard"
+      },
+      "results": {
+        "success": "You ride the glitch to the edge of collapse, then snap it clean. The shard stabilizes and the memories lock into place.",
+        "partial_success": "You manage partial stabilization. The shard holds but some threads remain loose.",
+        "failure": "The heart resists your control. The shard remains unstable, though you've learned something from the attempt."
+      }
+    },
+    {
+      "choice_id": "rewrite-core",
+      "label": "Rewrite the heart and free the trapped events",
+      "requires_stats": ["resolve", "glitch_control"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard"
+      },
+      "results": {
+        "success": "You break the constraints and rewrite the core. The trapped events flow free, reshaping the shard's timeline.",
+        "partial_success": "You free some events but the core structure resists full rewriting.",
+        "failure": "The core's defenses are too strong. Your attempt fails, leaving the heart unchanged."
+      }
+    },
+    {
+      "choice_id": "extract-fragments",
+      "label": "Extract key fragments and abandon the rest",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal"
+      },
+      "results": {
+        "success": "You carefully extract the most valuable fragments. The shard collapses behind you, but you've secured what matters.",
+        "partial_success": "You grab some fragments but miss others as the shard begins to destabilize.",
+        "failure": "The extraction fails. The fragments slip away as the shard's structure shifts."
+      }
+    }
+  ]
+}
+

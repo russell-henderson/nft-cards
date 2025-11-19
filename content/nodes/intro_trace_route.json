@@ -1,0 +1,64 @@
+{
+  "node_id": "intro_trace_route",
+  "type": "story",
+  "title": "Trace Route",
+  "description": "You follow the corrupted packets into the city's maintenance subnets and watch the signal fork. One branch winds toward civic infrastructure while another dives into private encrypted meshes, each path promising a different version of what the Spire really did.",
+  "encounter_tags": [
+    "subnet",
+    "signal",
+    "risk-med",
+    "key-shard",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "follow_civic_route",
+      "label": "Follow the public civic routing path into infrastructure logs.",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["focus"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You lock onto the civic branch and uncover how traffic signals, transit lines, and emergency channels all shifted in unison. The city itself looks like it tried to soften the impact of the coming collapse.",
+        "partial_success": "You piece together enough civic logs to show that systems reacted to the signal, but key intervals are missing. The record hints at coordinated intervention without proving who drove it.",
+        "failure": "The civic route collapses into permission errors and scrubbed records. You are left with only a redacted skeleton that says something happened, but not what or why."
+      }
+    },
+    {
+      "choice_id": "follow_private_route",
+      "label": "Follow the encrypted private routing path into hidden meshes.",
+      "requires_stats": ["focus", "link_capacity"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["focus", "link_capacity"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You ride the encrypted branch into private boardrooms and unlisted servers, finding quiet messages that anticipate the Spire event. Someone with access knew the signal was coming and tried to prepare in secret.",
+        "partial_success": "You get partial traces into private networks and see frantic activity, but most payloads remain unreadable. The pattern implies foreknowledge without revealing names or motives.",
+        "failure": "Encryption handshakes fall out of sync and shut you out. The private route seals behind you, leaving only the civic path as a reliable line of inquiry."
+      }
+    },
+    {
+      "choice_id": "split_attention",
+      "label": "Split your Archivist across both branches at once.",
+      "requires_stats": ["link_capacity", "glitch_control"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["link_capacity", "glitch_control"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You mirror yourself across both routes, juggling civic logs and private meshes without dropping a frame. The combined view shows a city reacting in public while a smaller circle pulls hidden levers behind the scenes.",
+        "partial_success": "You keep both branches alive but at a cost. The split attention leaves gaps in each record, enough for a composite narrative but not enough to silence future doubt.",
+        "failure": "The split destabilizes your signal and triggers protective throttling. Both branches degrade into partial snapshots, and you retreat with a headache of half formed theories instead of a solid lead."
+      }
+    }
+  ]
+}
+

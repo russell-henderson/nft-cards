@@ -1,0 +1,48 @@
+{
+  "node_id": "challenge_subway_reflections",
+  "type": "challenge",
+  "title": "Subway Reflections",
+  "description": "In underground transit camera feeds, you see old arguments replaying and merging with the Spire signal. The memories tempt you to rewrite them, to smooth out the conflicts and create a cleaner narrative.",
+  "encounter_tags": [
+    "undercity",
+    "memory",
+    "risk-med",
+    "rising",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "resist_altering",
+      "label": "Use Resolve to resist the temptation to alter recorded memories.",
+      "requires_stats": ["resolve"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["resolve"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You hold firm against the urge to rewrite history. The memories remain intact, preserving the raw truth of those moments even as the Spire signal tries to reshape them.",
+        "partial_success": "You resist most of the temptation, but some minor edits slip through. The core memories stay true, though their edges blur slightly under the signal's pressure.",
+        "failure": "The temptation overwhelms you, and you find yourself smoothing out conflicts without realizing it. The memories become cleaner but less authentic, and you lose track of what was original."
+      }
+    },
+    {
+      "choice_id": "tag_and_map",
+      "label": "Use Focus to tag and map the memories without altering them.",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["focus"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You catalog the memories with precise tags, mapping their relationships and timestamps. The subway feeds become a clear reference point for understanding how the signal affected stored experiences.",
+        "partial_success": "You tag most of the memories successfully, but some slip past your cataloging system. The map is useful but incomplete, leaving gaps in your understanding of the signal's effects.",
+        "failure": "The memories move too fast for your tagging system to keep up. They blur together into an indecipherable stream, and you lose the ability to distinguish original from altered content."
+      }
+    }
+  ]
+}
+

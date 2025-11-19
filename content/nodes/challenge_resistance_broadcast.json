@@ -1,0 +1,48 @@
+{
+  "node_id": "challenge_resistance_broadcast",
+  "type": "challenge",
+  "title": "Resistance Broadcast",
+  "description": "A guerrilla station hijacked the Spire minutes before the Collapse. Their encrypted feed is partially intact, broadcasting a manifesto that challenges the official narrative. The signal fragments across multiple channels, each piece critical to understanding their message.",
+  "encounter_tags": [
+    "neon-district",
+    "resistance",
+    "risk-high",
+    "key-shard",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "hold_multiple_channels",
+      "label": "Use Link Capacity to hold multiple channels of their message simultaneously.",
+      "requires_stats": ["link_capacity"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["link_capacity"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You maintain connections across all channels, weaving the fragments into a coherent whole. The manifesto reveals that the resistance was trying to contain something worse than the Collapse, not cause it.",
+        "partial_success": "You hold most channels but lose a few critical fragments. The manifesto is mostly complete, revealing their containment efforts, but key details about what they were fighting remain unclear.",
+        "failure": "The channels overwhelm your capacity and collapse into static. You catch only fragments of the manifesto, enough to know they were active but not enough to understand their true purpose."
+      }
+    },
+    {
+      "choice_id": "reconstruct_manifesto",
+      "label": "Use Focus to reconstruct a coherent manifesto from the fragments.",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["focus"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You piece together the fragments into a clear manifesto. The resistance's message shows they were attempting to prevent a mind-wide infection, not sabotage the city. Their actions were defensive, not destructive.",
+        "partial_success": "You reconstruct most of the manifesto, but some sections remain ambiguous. The core message is clear—they were trying to contain something—but the specifics of what they feared are lost.",
+        "failure": "The fragments refuse to align, and your reconstruction collapses into contradictory statements. The manifesto remains a puzzle, and you risk mislabeling the resistance as the cause of the Collapse."
+      }
+    }
+  ]
+}
+

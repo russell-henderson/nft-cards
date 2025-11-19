@@ -1,0 +1,48 @@
+{
+  "node_id": "challenge_archive_mislabel",
+  "type": "challenge",
+  "title": "Archive Mislabel",
+  "description": "Some past Archivist misclassified part of this timeline, marking events as routine when they were actually critical. You can either preserve their work out of respect or flag it as suspect and risk questioning a colleague's judgment.",
+  "encounter_tags": [
+    "surface",
+    "memory",
+    "risk-med",
+    "rising",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "find_contradictions",
+      "label": "Use Focus to find contradictions in the labeling without changing it yet.",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["focus"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You identify clear contradictions between the labels and the actual events. The misclassification becomes obvious, giving you solid evidence to support flagging the record.",
+        "partial_success": "You find some contradictions, but they are not definitive. The mislabeling is suspicious but could be explained by incomplete information available to the previous Archivist.",
+        "failure": "The contradictions are too subtle to identify clearly. The labels seem plausible given the context, and you cannot prove the misclassification without deeper investigation."
+      }
+    },
+    {
+      "choice_id": "change_colleague_record",
+      "label": "Use Resolve to change a colleague's record and flag it as suspect.",
+      "requires_stats": ["resolve"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["resolve"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You make the difficult decision to flag the mislabeling. The record is corrected, and future Archivists will see the accurate classification. Your colleague's work is questioned, but the truth is preserved.",
+        "partial_success": "You flag the record but add a note explaining the context. The correction stands, but you acknowledge the previous Archivist may have worked with limited information.",
+        "failure": "You hesitate to question a colleague's work, and the mislabeling remains. The record stays incorrect, potentially misleading future investigations."
+      }
+    }
+  ]
+}
+

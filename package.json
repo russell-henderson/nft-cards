@@ -1,0 +1,25 @@
+{
+  "name": "neon-archivists",
+  "version": "1.0.0",
+  "description": "Neon Archivists: Archive Runs - Game-focused NFT collection with browser-based narrative strategy game",
+  "private": true,
+  "workspaces": [
+    "contracts",
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/neon-archivists.git"
+  },
+  "license": "MIT"
+}
+

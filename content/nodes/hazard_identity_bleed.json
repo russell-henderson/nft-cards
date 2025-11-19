@@ -1,0 +1,48 @@
+{
+  "node_id": "hazard_identity_bleed",
+  "type": "hazard",
+  "title": "Identity Bleed",
+  "description": "Stored identities in the Archives bleed into your own, whispering advice or demands. The boundaries between your Archivist and the archived personas begin to blur, threatening your sense of self.",
+  "encounter_tags": [
+    "undercity",
+    "memory",
+    "risk-high",
+    "turning-point",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "maintain_identity",
+      "label": "Use Resolve to maintain your identity and resist the bleed.",
+      "requires_stats": ["resolve"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["resolve"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You hold firm to your identity and push back against the bleeding personas. Your sense of self remains intact, and you gain insight into the archived identities without losing yourself.",
+        "partial_success": "You maintain most of your identity, but some fragments of the archived personas stick with you. You remain yourself, but with echoes of others that may surface later.",
+        "failure": "The identity bleed overwhelms your resistance, and you lose track of where you end and the archived personas begin. Your sense of self becomes fragmented, affecting your future decisions."
+      }
+    },
+    {
+      "choice_id": "stabilize_with_glitch_control",
+      "label": "Use Glitch Control to stabilize the boundaries and prevent further bleed.",
+      "requires_stats": ["glitch_control"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["glitch_control"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You stabilize the boundaries and seal off the identity bleed. The archived personas remain accessible for information, but they cannot contaminate your core identity.",
+        "partial_success": "You stabilize most of the boundaries, but some minor bleeding continues. Your identity is mostly safe, though you may experience occasional echoes from the archived personas.",
+        "failure": "The boundaries collapse, and the identity bleed accelerates. Multiple archived personas merge with your own, creating a fragmented identity that will complicate future encounters."
+      }
+    }
+  ]
+}
+

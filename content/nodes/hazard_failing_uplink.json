@@ -1,0 +1,48 @@
+{
+  "node_id": "hazard_failing_uplink",
+  "type": "hazard",
+  "title": "Failing Uplink",
+  "description": "Near the Spire core, your uplink strength drops dramatically. The connection becomes unstable, flickering between active and dead. A bad roll here might end the run early, cutting you off from the Archive entirely.",
+  "encounter_tags": [
+    "spire-core",
+    "signal",
+    "risk-high",
+    "climax",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "stabilize_uplink",
+      "label": "Use Link Capacity to stabilize the uplink and maintain the connection.",
+      "requires_stats": ["link_capacity"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["link_capacity"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You stabilize the uplink and maintain a strong connection despite the interference. The link holds firm, allowing you to continue your investigation near the Spire core.",
+        "partial_success": "You stabilize the uplink but at reduced capacity. The connection holds, but it is weaker than normal, limiting your ability to process data efficiently.",
+        "failure": "The uplink fails completely, and you lose connection to the Archive. The run ends prematurely, and you must start over from a different approach."
+      }
+    },
+    {
+      "choice_id": "boost_signal",
+      "label": "Attempt to boost the signal strength to overcome the interference.",
+      "requires_stats": ["glitch_control"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["glitch_control"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You boost the signal and push through the interference. The uplink strengthens, giving you a clearer connection than before, though the effort leaves you temporarily drained.",
+        "partial_success": "You boost the signal but cannot fully overcome the interference. The uplink improves but remains unstable, requiring constant attention to maintain.",
+        "failure": "The signal boost backfires and causes a complete uplink failure. The connection collapses, ending the run and forcing you to restart from an earlier point."
+      }
+    }
+  ]
+}
+

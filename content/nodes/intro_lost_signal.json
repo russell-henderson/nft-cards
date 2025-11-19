@@ -1,0 +1,64 @@
+{
+  "node_id": "intro_lost_signal",
+  "type": "story",
+  "title": "Lost Signal",
+  "description": "You sync to a street level broadcast tower on the edge of Rhea City as the Spire begins to flicker. The news feed sounds normal at first, but a faint second voice rides under the anchor, like an echo from a different channel that should not exist.",
+  "encounter_tags": [
+    "surface",
+    "signal",
+    "risk-low",
+    "intro",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "listen_broadcast",
+      "label": "Focus on the broadcast audio and listen for hidden artifacts.",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "easy",
+        "primary_stats": ["focus"],
+        "risk": "low"
+      },
+      "results": {
+        "success": "You isolate the buried channel and freeze a clean segment of the phantom voice. It speaks coordinates that do not appear on any public map, and your Archivist tags them as a priority lead.",
+        "partial_success": "You catch fragments of the phantom voice, enough to confirm that it is not simple interference. The coordinates are incomplete, but you log the anomaly for later reconstruction.",
+        "failure": "You amplify the wrong frequencies and drown the phantom channel in static. The broadcast continues untouched while the hidden voice slips away, leaving only a vague sense of something important missed."
+      }
+    },
+    {
+      "choice_id": "scan_metadata",
+      "label": "Scan the stream metadata and routing path for anomalies.",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "easy",
+        "primary_stats": ["focus"],
+        "risk": "low"
+      },
+      "results": {
+        "success": "You trace a subtle routing detour that loops the broadcast through a maintenance subnet before it reaches the city. Someone slipped an extra hop into the path, and you record the subnet signature.",
+        "partial_success": "You confirm that the broadcast takes an unusual route, but the exact maintenance node remains fuzzy. You store a blurred routing map that will still help anchor later traces.",
+        "failure": "The metadata returns as a dense block of conflicting timestamps and spoofed origins. You flag the route as corrupted and move on without a clear sense of where the diversion occurred."
+      }
+    },
+    {
+      "choice_id": "request_deeper_layers",
+      "label": "Ignore surface noise and request access to deeper archive layers.",
+      "requires_stats": [],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "easy",
+        "primary_stats": [],
+        "risk": "low"
+      },
+      "results": {
+        "success": "You treat the surface feed as disposable and pull a priority channel to the city's internal archives. Access is granted, and you are handed a stack of deeper records at the cost of abandoning this first anomaly.",
+        "partial_success": "You gain partial access to deeper records while the broadcast continues in the background. The system warns that some shallow anomalies may be lost if you do not bookmark them quickly.",
+        "failure": "Your request for deeper access collides with ongoing maintenance and is throttled. You lose valuable time while the broadcast finishes, and by the time approval arrives, the moment has passed."
+      }
+    }
+  ]
+}
+

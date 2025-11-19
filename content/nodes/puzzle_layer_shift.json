@@ -1,0 +1,48 @@
+{
+  "node_id": "puzzle_layer_shift",
+  "type": "puzzle",
+  "title": "Layer Shift",
+  "description": "You must align multiple layers of a city map to reveal where the Spire's beam first deviated. Each layer shows a different aspect of the city's structure, and only when they align correctly does the deviation point become visible.",
+  "encounter_tags": [
+    "neon-district",
+    "memory",
+    "risk-low",
+    "rising",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "align_layers_focus",
+      "label": "Use Focus to carefully align the layers and find the deviation point.",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "easy",
+        "primary_stats": ["focus"],
+        "risk": "low"
+      },
+      "results": {
+        "success": "You align the layers with precision and reveal the exact point where the Spire's beam first deviated. The deviation point marks a critical moment in the timeline, showing when things began to go wrong.",
+        "partial_success": "You align most of the layers correctly, but some remain slightly off. The deviation point is visible but not precisely located, giving you a general area to investigate.",
+        "failure": "The layers refuse to align, and the deviation point remains hidden. You cannot determine where the Spire's beam first went wrong, leaving a gap in your understanding."
+      }
+    },
+    {
+      "choice_id": "align_layers_link_capacity",
+      "label": "Use Link Capacity to hold multiple layers simultaneously while aligning them.",
+      "requires_stats": ["link_capacity"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["link_capacity"],
+        "risk": "low"
+      },
+      "results": {
+        "success": "You hold all layers in your awareness simultaneously and align them perfectly. The deviation point becomes crystal clear, revealing the precise moment and location of the Spire's first error.",
+        "partial_success": "You hold most layers but lose track of a few. The alignment is mostly correct, and you can see the deviation point, though some details remain unclear.",
+        "failure": "Holding all layers simultaneously overwhelms your capacity, and they collapse into a jumbled mess. The alignment fails, and you must try a different approach."
+      }
+    }
+  ]
+}
+

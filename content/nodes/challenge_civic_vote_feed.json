@@ -1,0 +1,48 @@
+{
+  "node_id": "challenge_civic_vote_feed",
+  "type": "challenge",
+  "title": "Civic Vote Feed",
+  "description": "A civic vote feed shows dramatic changes in public opinion minutes before the Collapse. The shift is too sudden to be natural, and you must decide whether to mark this as manipulated by the Spire signal or accept it as genuine civic sentiment.",
+  "encounter_tags": [
+    "neon-district",
+    "conspiracy",
+    "risk-med",
+    "rising",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "mark_uncomfortable_truth",
+      "label": "Use Resolve to mark this as an uncomfortable truth, acknowledging potential manipulation.",
+      "requires_stats": ["resolve"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["resolve"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You mark the vote feed as potentially manipulated, preserving the data but flagging it for further investigation. The uncomfortable truth is recorded, even if it challenges official narratives.",
+        "partial_success": "You mark the feed with a cautionary note, but stop short of declaring it manipulated. The data is preserved with a question mark, leaving room for interpretation.",
+        "failure": "You cannot bring yourself to mark the feed as suspect, and it remains classified as genuine civic sentiment. The potential manipulation goes unrecorded."
+      }
+    },
+    {
+      "choice_id": "show_spire_alignment",
+      "label": "Use Focus to show that the shift aligns precisely with the Spire spike.",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["focus"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You prove that the vote shift aligns exactly with the Spire signal spike. The correlation is undeniable, providing clear evidence that the civic sentiment was manipulated.",
+        "partial_success": "You find a strong correlation but cannot prove causation. The alignment is suspicious, but other factors could explain the timing.",
+        "failure": "The correlation is too weak to prove manipulation. The vote shift could be coincidental, and you cannot definitively link it to the Spire signal."
+      }
+    }
+  ]
+}
+

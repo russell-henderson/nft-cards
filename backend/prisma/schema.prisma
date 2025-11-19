@@ -1,0 +1,88 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Player {
+  id            String   @id @default(uuid())
+  walletAddress String   @unique @db.VarChar(42)
+  createdAt     DateTime @default(now())
+  lastSeenAt    DateTime @updatedAt
+  accountLevel  Int      @default(1)
+  accountXp     Int      @default(0)
+
+  archivists    ArchivistProfile[]
+  runs          Run[]
+  items         Item[]
+
+  @@index([walletAddress])
+}
+
+model ArchivistProfile {
+  id            String   @id @default(uuid())
+  walletAddress String   @db.VarChar(42)
+  tokenId       String   @db.VarChar(20)
+  level         Int      @default(1)
+  xp            Int      @default(0)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  player        Player   @relation(fields: [walletAddress], references: [walletAddress], onDelete: Cascade)
+  runs          Run[]
+
+  @@unique([walletAddress, tokenId])
+  @@index([walletAddress])
+  @@index([tokenId])
+}
+
+model Run {
+  id              String   @id @default(uuid())
+  walletAddress   String   @db.VarChar(42)
+  tokenId         String   @db.VarChar(20)
+  seed            String   @db.Text
+  state           String   @default("in_progress") // in_progress, completed, abandoned
+  outcome         String?  // success, failure, partial_success
+  score           Int?
+  durationSeconds Int?
+  startedAt       DateTime @default(now())
+  endedAt         DateTime?
+  expiresAt       DateTime? // Run expiry timestamp (e.g., 30 minutes from start)
+  nodeSequence    String?  @db.Text // JSON array of node IDs in order
+  currentNodeIndex Int     @default(0) // Current position in node sequence
+  nodeHistory     String?  @db.Text // JSON array of completed node results
+
+  player          Player           @relation(fields: [walletAddress], references: [walletAddress], onDelete: Cascade)
+  archivist       ArchivistProfile @relation(fields: [walletAddress, tokenId], references: [walletAddress, tokenId], onDelete: Cascade)
+
+  @@index([walletAddress])
+  @@index([tokenId])
+  @@index([state])
+  @@index([startedAt])
+  @@index([expiresAt])
+}
+
+model Item {
+  id          String   @id @default(uuid())
+  walletAddress String @db.VarChar(42)
+  itemType    String
+  name        String
+  rarity      String
+  quantity    Int      @default(1)
+  metadataJson String? @db.Text
+  equippedOn  String? @db.VarChar(20) // tokenId if equipped
+  slot        String?  // artifact, support, wildcard
+  createdAt   DateTime @default(now())
+
+  player      Player   @relation(fields: [walletAddress], references: [walletAddress], onDelete: Cascade)
+
+  @@index([walletAddress])
+  @@index([itemType])
+}
+

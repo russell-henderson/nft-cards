@@ -1,0 +1,48 @@
+{
+  "node_id": "challenge_signal_simulation",
+  "type": "challenge",
+  "title": "Signal Simulation",
+  "description": "You simulate the triggering of the Spire signal in a sandboxed environment to see what it was meant to do. The simulation threatens to leak into real archives, risking contamination of actual historical records.",
+  "encounter_tags": [
+    "subnet",
+    "signal",
+    "risk-high",
+    "key-shard",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "configure_accurate_model",
+      "label": "Use Focus to configure an accurate model of the Spire signal.",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["focus"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You build a precise model that reveals the signal's true purpose: a containment protocol designed to halt a spreading corruption. The simulation shows it was meant to save the city, not destroy it.",
+        "partial_success": "You create a mostly accurate model, but some parameters remain uncertain. The simulation suggests a containment purpose, though the exact mechanism is not fully clear.",
+        "failure": "Your model is too simplified, and the simulation produces misleading results. You cannot determine the signal's true purpose, and the exercise yields little insight."
+      }
+    },
+    {
+      "choice_id": "prevent_leakage",
+      "label": "Use Glitch Control to keep the simulation from leaking into real archives.",
+      "requires_stats": ["glitch_control"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["glitch_control"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You maintain strict containment, preventing any leakage from the simulation. The sandbox holds firm, and you can observe the signal's behavior without risking contamination of real records.",
+        "partial_success": "You prevent most leakage, but a few minor fragments escape the sandbox. The contamination is minimal and can be cleaned, but it adds risk to the operation.",
+        "failure": "The simulation breaks containment and leaks into the archives. You must immediately shut it down, losing the data but preventing further contamination. The exercise ends with partial results."
+      }
+    }
+  ]
+}
+

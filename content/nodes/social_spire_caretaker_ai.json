@@ -1,0 +1,48 @@
+{
+  "node_id": "social_spire_caretaker_ai",
+  "type": "social",
+  "title": "Spire Caretaker AI",
+  "description": "An old caretaker AI for the Spire claims that the signal was a last resort safety measure, not an accident. Your choices here determine how much of that claim goes into the final record, shaping the official narrative of the Collapse.",
+  "encounter_tags": [
+    "spire-core",
+    "conspiracy",
+    "risk-high",
+    "key-shard",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "record_full_claim",
+      "label": "Use Focus to record the AI's full claim and verify its logic.",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["focus"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You verify the AI's logic and record its full claim. The testimony reveals that the signal was indeed a containment measure, fundamentally changing the narrative of the Collapse from accident to sacrifice.",
+        "partial_success": "You record most of the AI's claim but cannot fully verify its logic. The testimony is preserved but marked as potentially unreliable, leaving room for doubt in the final record.",
+        "failure": "You cannot verify the AI's claim, and its testimony remains unconfirmed. The critical information is lost, and the official narrative continues to treat the signal as an accident."
+      }
+    },
+    {
+      "choice_id": "evaluate_claim_resolve",
+      "label": "Use Resolve to evaluate whether to trust the AI's claim and include it in the record.",
+      "requires_stats": ["resolve"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["resolve"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You make the difficult decision to trust the AI and include its claim in the record. The testimony becomes part of the official narrative, revealing the signal as a necessary containment measure.",
+        "partial_success": "You include the AI's claim but with reservations. The testimony is recorded but marked as requiring further verification, leaving the narrative partially uncertain.",
+        "failure": "You decide not to trust the AI's claim, and its testimony is excluded from the record. The official narrative remains unchanged, and the truth about the signal's purpose is lost."
+      }
+    }
+  ]
+}
+

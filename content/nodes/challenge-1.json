@@ -1,0 +1,38 @@
+{
+  "node_id": "signal-branch-2",
+  "type": "challenge",
+  "title": "Signal Fork",
+  "description": "Three overlapping signals press at the edge of your awareness. One feels stable, one unstable, one muted but deep.",
+  "encounter_tags": ["challenge", "focus"],
+  "choices": [
+    {
+      "choice_id": "stable-signal",
+      "label": "Lock onto the stable channel",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal"
+      },
+      "results": {
+        "success": "Your lens traces the stable signal and splits it into three paths. You find a clean branch with uncorrupted data and mark it for extraction.",
+        "partial_success": "You lock onto the signal long enough to capture a partial stream. The rest compresses into noise, but you hold onto a usable fragment.",
+        "failure": "The signal jumps out of phase faster than you expect. Your readings flood with static and you lose any trace of the original pattern."
+      }
+    },
+    {
+      "choice_id": "unstable-signal",
+      "label": "Ride the unstable spike",
+      "requires_stats": ["glitch_control"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard"
+      },
+      "results": {
+        "success": "You ride the glitch wave and extract high-value data from the chaos. The risk pays off.",
+        "partial_success": "You manage to stabilize the spike long enough to grab some data, but it costs you focus.",
+        "failure": "The unstable signal overwhelms your control. You're thrown off balance and lose the thread."
+      }
+    }
+  ]
+}
+

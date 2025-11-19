@@ -1,0 +1,48 @@
+{
+  "node_id": "social_old_archivist_log",
+  "type": "social",
+  "title": "Old Archivist Log",
+  "description": "You access a log left by a previous Archivist that questioned the official story of the Collapse. Their words are preserved in the Archive, a voice from the past challenging the narrative you have been told.",
+  "encounter_tags": [
+    "surface",
+    "memory",
+    "risk-low",
+    "rising",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "read_log_carefully",
+      "label": "Read the log carefully and consider the previous Archivist's questions.",
+      "requires_stats": ["resolve"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "easy",
+        "primary_stats": ["resolve"],
+        "risk": "low"
+      },
+      "results": {
+        "success": "You read the log with an open mind and find valuable questions that challenge your assumptions. The previous Archivist's perspective adds depth to your investigation, revealing angles you had not considered.",
+        "partial_success": "You read the log but remain skeptical of some claims. The questions are interesting, though you are not fully convinced they are relevant to your current investigation.",
+        "failure": "You dismiss the log as outdated or irrelevant, missing the important questions it raises. The previous Archivist's perspective is lost, and you continue with your original assumptions."
+      }
+    },
+    {
+      "choice_id": "cross_reference_claims",
+      "label": "Cross reference the log's claims with your current findings.",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "easy",
+        "primary_stats": ["focus"],
+        "risk": "low"
+      },
+      "results": {
+        "success": "You find strong correlations between the log's questions and your own findings. The previous Archivist's suspicions align with evidence you have uncovered, validating their concerns.",
+        "partial_success": "You find some correlations but also contradictions. The log provides useful insights, though not all of its claims are supported by current evidence.",
+        "failure": "The log's claims do not align with your findings, and you cannot verify its questions. The previous Archivist's perspective remains unconfirmed, leaving you uncertain of its value."
+      }
+    }
+  ]
+}
+

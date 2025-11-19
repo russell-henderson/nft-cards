@@ -1,0 +1,48 @@
+{
+  "node_id": "hazard_feedback_storm",
+  "type": "hazard",
+  "title": "Feedback Storm",
+  "description": "A feedback storm of repeated frames and audio loops threatens to desync your Archivist. The same moments replay endlessly, each iteration adding distortion until the signal threatens to collapse entirely.",
+  "encounter_tags": [
+    "subnet",
+    "signal",
+    "risk-high",
+    "rising",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "cut_connection_early",
+      "label": "Cut the connection early and lose some data to preserve stability.",
+      "requires_stats": ["glitch_control"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["glitch_control"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You sever the connection before the storm can fully destabilize your Archivist. You lose some data, but your core remains stable and you can continue the investigation.",
+        "partial_success": "You cut the connection but not quite fast enough. Some distortion lingers, affecting your processing speed, but you avoid a complete desync.",
+        "failure": "The storm overwhelms you before you can disconnect. Your Archivist desynchronizes, and you must spend valuable time recovering before you can proceed."
+      }
+    },
+    {
+      "choice_id": "ride_storm",
+      "label": "Ride the storm for higher reward, accepting the high risk of desync.",
+      "requires_stats": ["glitch_control"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["glitch_control"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You ride the feedback storm and extract valuable data from the chaos. The risk pays off, revealing hidden patterns in the signal that would have been lost with an early disconnect.",
+        "partial_success": "You survive the storm but at a cost. You gain some useful data, but the feedback leaves lasting distortion that will affect future encounters.",
+        "failure": "The storm overwhelms your control and forces a catastrophic desync. You lose all progress from this node and must restart your connection, losing valuable time and data."
+      }
+    }
+  ]
+}
+

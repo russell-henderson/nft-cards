@@ -1,0 +1,64 @@
+{
+  "node_id": "boss_public_record_vote",
+  "type": "boss",
+  "title": "Public Record Vote",
+  "description": "At the end, you must decide what goes into the public Archive: the harsh full truth, a softened narrative that protects some reputations, or a redacted version that hides the failsafe entirely. This choice will shape how future Archivists understand the Collapse and may affect later seasons.",
+  "encounter_tags": [
+    "neon-district",
+    "sacrifice",
+    "risk-high",
+    "key-shard",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "full_truth",
+      "label": "Record the full truth, including the failsafe and the containment measure.",
+      "requires_stats": ["resolve", "focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["resolve", "focus"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You record the complete truth, including the failsafe's role and the containment measure. The public Archive now holds the full story of the Collapse as a necessary sacrifice, setting a precedent for honest record-keeping that may grant special badges or long-term modifiers.",
+        "partial_success": "You record most of the truth but omit some of the harshest details. The core narrative is preserved, though softened slightly, and the record remains mostly accurate.",
+        "failure": "You struggle to record the full truth, and the record becomes fragmented. Important details are lost, and the public Archive receives an incomplete narrative that may mislead future Archivists."
+      }
+    },
+    {
+      "choice_id": "softened_narrative",
+      "label": "Create a softened narrative that protects some reputations while preserving core facts.",
+      "requires_stats": ["resolve"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["resolve"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You craft a narrative that preserves the essential truth while protecting certain reputations. The record is accurate but more palatable, balancing honesty with compassion, and may grant moderate rewards.",
+        "partial_success": "You soften the narrative but lose some important details in the process. The record is mostly accurate but incomplete, leaving gaps that future Archivists will need to fill.",
+        "failure": "The softened narrative becomes too vague, and the core truth is obscured. The record fails to convey the essential facts, potentially misleading future investigations."
+      }
+    },
+    {
+      "choice_id": "redacted_version",
+      "label": "Create a redacted version that hides the failsafe entirely, preserving only the surface events.",
+      "requires_stats": ["resolve"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["resolve"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You create a redacted version that hides the failsafe while preserving the surface narrative. The public Archive shows the Collapse as an accident, protecting the truth from those who might misuse it, though this choice may limit future narrative options.",
+        "partial_success": "You redact most of the failsafe information, but some hints remain. The record is mostly surface-level, though careful Archivists might detect the gaps.",
+        "failure": "The redaction fails to fully hide the failsafe, and hints of the truth leak through. The record is neither fully redacted nor fully honest, creating confusion for future Archivists."
+      }
+    }
+  ]
+}
+

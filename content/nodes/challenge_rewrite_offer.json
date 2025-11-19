@@ -1,0 +1,48 @@
+{
+  "node_id": "challenge_rewrite_offer",
+  "type": "challenge",
+  "title": "Rewrite Offer",
+  "description": "The system offers a shortcut: rewrite one key event to make the narrative clean and heroic, at the cost of accuracy. The temptation is strong—a simple edit could turn this messy collapse into a clear story of sacrifice and purpose.",
+  "encounter_tags": [
+    "subnet",
+    "sacrifice",
+    "risk-high",
+    "turning-point",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "refuse_easy_story",
+      "label": "Use Resolve to refuse the easy story and preserve the messy truth.",
+      "requires_stats": ["resolve"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["resolve"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You reject the rewrite and keep the complex, uncomfortable truth. The narrative remains messy, but it is accurate, and future Archivists will have the full picture to work with.",
+        "partial_success": "You resist most of the temptation but allow one small edit to smooth a particularly rough edge. The core truth remains, though slightly polished.",
+        "failure": "The temptation proves too strong, and you accept the rewrite. The narrative becomes cleaner and more heroic, but it loses the uncomfortable details that might have revealed deeper truths."
+      }
+    },
+    {
+      "choice_id": "test_partial_rewrite",
+      "label": "Use Glitch Control to safely test a partial rewrite without committing to it.",
+      "requires_stats": ["glitch_control"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["glitch_control"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You create a test version of the rewrite and compare it to the original. The exercise reveals what would be lost, helping you make an informed decision to preserve the truth.",
+        "partial_success": "You test the rewrite but cannot fully isolate it from the real records. Some minor changes leak through, though the core narrative remains intact.",
+        "failure": "The test rewrite escapes your control and partially overwrites the original. You manage to restore most of it, but some details are permanently altered."
+      }
+    }
+  ]
+}
+

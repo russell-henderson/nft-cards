@@ -1,0 +1,64 @@
+{
+  "node_id": "boss_spire_failsafe",
+  "type": "boss",
+  "title": "Spire Failsafe",
+  "description": "You confront the Spire's failsafe logic that actually fired the signal. It asks whether you will preserve its version of events, which paints the collapse as a necessary sacrifice to stop a mind-wide infection. The truth is harsh and bleak, but it is the truth.",
+  "encounter_tags": [
+    "spire-core",
+    "sacrifice",
+    "risk-high",
+    "key-shard",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "preserve_failsafe_version",
+      "label": "Preserve the failsafe's version, accepting the bleak truth of necessary sacrifice.",
+      "requires_stats": ["resolve", "focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "extreme",
+        "primary_stats": ["resolve", "focus"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You preserve the failsafe's full testimony, recording the harsh truth that the Collapse was a containment measure, not an accident. The narrative becomes one of sacrifice and necessity, yielding high XP and rare items, but the truth is preserved for future Archivists.",
+        "partial_success": "You preserve most of the failsafe's version but soften some of the harshest details. The core truth remains—it was a containment measure—but the narrative is slightly more palatable, yielding moderate rewards.",
+        "failure": "You cannot fully accept the failsafe's version, and the record remains fragmented. Key data is locked, and this Archivist may be marked as unreliable for future investigations. The truth is partially lost."
+      }
+    },
+    {
+      "choice_id": "challenge_failsafe_logic",
+      "label": "Challenge the failsafe's logic and demand proof of the infection threat.",
+      "requires_stats": ["focus", "glitch_control"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "extreme",
+        "primary_stats": ["focus", "glitch_control"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You force the failsafe to reveal its evidence, and the proof is undeniable. The infection threat was real, validating the containment measure. You record both the threat and the response, creating a complete narrative.",
+        "partial_success": "You challenge the failsafe and get partial evidence, but some proof remains locked. The infection threat appears credible, though not fully proven, leaving room for doubt in the record.",
+        "failure": "The failsafe refuses to provide proof, and your challenge fails. The record remains incomplete, and you cannot verify whether the containment measure was truly necessary or simply a mistake."
+      }
+    },
+    {
+      "choice_id": "negotiate_partial_record",
+      "label": "Negotiate a partial record that preserves the truth but softens its presentation.",
+      "requires_stats": ["resolve", "glitch_control"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["resolve", "glitch_control"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You negotiate a balanced record that preserves the essential truth while making it more accessible. The narrative acknowledges the containment measure without overwhelming future Archivists with its full bleakness.",
+        "partial_success": "You negotiate a partial record, but some compromises weaken the truth. The core facts remain, but important details are lost in the effort to make the narrative more palatable.",
+        "failure": "The negotiation fails, and you must choose between the full bleak truth or a softened version that loses critical details. The record becomes either too harsh or too incomplete."
+      }
+    }
+  ]
+}
+

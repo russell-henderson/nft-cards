@@ -1,0 +1,48 @@
+{
+  "node_id": "challenge_undercity_courier",
+  "type": "challenge",
+  "title": "Undercity Courier",
+  "description": "A physical courier in the Undercity carried a hardware key that interacted with the Spire just before the signal. You must reconstruct their route from scattered feeds, low-grade sensors, and partial camera coverage.",
+  "encounter_tags": [
+    "undercity",
+    "resistance",
+    "risk-med",
+    "rising",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "stick_with_evidence",
+      "label": "Use Resolve to stick with incomplete evidence and piece together the route.",
+      "requires_stats": ["resolve"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "easy",
+        "primary_stats": ["resolve"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You work with the fragmentary evidence and build a coherent route. The courier's path becomes clear, showing they moved from the Undercity toward the Spire's maintenance access points.",
+        "partial_success": "You piece together most of the route, but some segments remain uncertain. The courier's general direction is clear, though specific waypoints are missing.",
+        "failure": "The evidence is too scattered to form a coherent route. The courier's movements remain a mystery, and you cannot determine how they reached the Spire."
+      }
+    },
+    {
+      "choice_id": "cross_reference_sensors",
+      "label": "Use Link Capacity to cross reference multiple low-grade sensors simultaneously.",
+      "requires_stats": ["link_capacity"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["link_capacity"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You correlate data from dozens of sensors and reconstruct the courier's complete route. The path reveals they were delivering the hardware key to someone with Spire access, suggesting a coordinated plan.",
+        "partial_success": "You cross-reference most sensors successfully, but some feeds are too degraded to use. The route is mostly complete, with a few gaps that require inference.",
+        "failure": "The sensor feeds are too inconsistent to correlate effectively. The cross-referencing fails, and you cannot determine the courier's route from the available data."
+      }
+    }
+  ]
+}
+

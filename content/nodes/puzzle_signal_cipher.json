@@ -1,0 +1,48 @@
+{
+  "node_id": "puzzle_signal_cipher",
+  "type": "puzzle",
+  "title": "Signal Cipher",
+  "description": "A repeating motif in the signal hides a numeric or symbolic cipher that reveals a location marker. The pattern is subtle, woven into the signal's structure like a hidden message waiting to be decoded.",
+  "encounter_tags": [
+    "subnet",
+    "signal",
+    "risk-med",
+    "rising",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "decode_pattern",
+      "label": "Use Focus to decode the repeating pattern and extract the location marker.",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["focus"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You decode the cipher and extract a precise location marker. The coordinates point to a hidden maintenance access point near the Spire, revealing a critical path forward.",
+        "partial_success": "You decode most of the cipher but miss a few symbols. The location marker is partially complete, giving you a general area but not the exact coordinates.",
+        "failure": "The cipher pattern eludes you, and you cannot extract the location marker. The hidden message remains locked, and you must find another way to locate the access point."
+      }
+    },
+    {
+      "choice_id": "brute_force_cipher",
+      "label": "Attempt to brute force the cipher using raw processing power.",
+      "requires_stats": ["link_capacity"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "hard",
+        "primary_stats": ["link_capacity"],
+        "risk": "high"
+      },
+      "results": {
+        "success": "You overwhelm the cipher with parallel processing and crack it open. The location marker is revealed, though the brute force approach leaves you temporarily drained.",
+        "partial_success": "You make progress on the cipher but cannot complete the brute force attack. The location marker remains partially decoded, requiring additional effort to fully extract.",
+        "failure": "The brute force attempt fails and triggers a security response. The cipher locks down further, and you lose the opportunity to decode it through this method."
+      }
+    }
+  ]
+}
+

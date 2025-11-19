@@ -1,0 +1,38 @@
+{
+  "node_id": "intro-1",
+  "type": "story",
+  "title": "Static Market",
+  "description": "You arrive in a market street frozen between frames. Vendors and customers hang mid gesture while neon signs flicker through old advertisements.",
+  "encounter_tags": ["intro", "market", "low-risk"],
+  "choices": [
+    {
+      "choice_id": "observe",
+      "label": "Observe the frozen crowd before acting",
+      "requires_stats": [],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "easy"
+      },
+      "results": {
+        "success": "You take in the scene carefully. Patterns emerge in the static—a data seam running through the vendor stalls.",
+        "partial_success": "You notice some details but the scene remains mostly opaque. A few signals stand out.",
+        "failure": "The static overwhelms your senses. You'll need to move forward with limited information."
+      }
+    },
+    {
+      "choice_id": "poke-signal",
+      "label": "Reach straight for the loudest signal in the static",
+      "requires_stats": [],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "unknown"
+      },
+      "results": {
+        "success": "The signal locks onto your awareness. A clear path opens through the frozen market.",
+        "partial_success": "You catch the signal but it's unstable. You gain some direction but at a cost.",
+        "failure": "The signal collapses into noise. You're left disoriented in the static."
+      }
+    }
+  ]
+}
+

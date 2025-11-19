@@ -1,0 +1,48 @@
+{
+  "node_id": "challenge_corporate_logs",
+  "type": "challenge",
+  "title": "Corporate Logs",
+  "description": "Corporate network logs show unusual access to the Spire maintenance interface from a private boardroom. Multiple companies appear in the records, their timestamps clustering around the moments just before the Collapse.",
+  "encounter_tags": [
+    "neon-district",
+    "conspiracy",
+    "risk-med",
+    "rising",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "reconstruct_timelines",
+      "label": "Use Focus to reconstruct timelines from the corporate access logs.",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["focus"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You piece together a clear timeline showing coordinated access from multiple boardrooms. The logs reveal a pattern of preparation, as if these companies knew the Spire event was coming.",
+        "partial_success": "You reconstruct most of the timeline, but some key intervals are missing or corrupted. The pattern suggests coordination, but you cannot prove direct communication between the companies.",
+        "failure": "The logs are too fragmented to reconstruct a coherent timeline. The access records exist, but their sequence and relationships remain unclear, leaving you with only suspicions."
+      }
+    },
+    {
+      "choice_id": "correlate_multiple_companies",
+      "label": "Use Link Capacity to correlate logs from multiple companies simultaneously.",
+      "requires_stats": ["link_capacity"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["link_capacity"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You cross-reference logs from all the companies and find a hidden coordination pattern. Their access sequences align too perfectly to be coincidence, revealing a conspiracy to prepare for the Spire signal.",
+        "partial_success": "You correlate most of the logs and find some alignment, but the full pattern remains partially obscured. There is evidence of coordination, but not enough to prove a conspiracy definitively.",
+        "failure": "The volume of logs overwhelms your capacity, and the correlations collapse into noise. You cannot determine whether the companies acted independently or in coordination."
+      }
+    }
+  ]
+}
+

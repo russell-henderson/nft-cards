@@ -1,0 +1,48 @@
+{
+  "node_id": "social_resistance_contact",
+  "type": "social",
+  "title": "Resistance Contact",
+  "description": "A semi autonomous profile of a resistance organizer will only share their perspective if you prove you are not rewriting them to fit a narrative. They have been burned before by Archivists who altered their words to match official stories.",
+  "encounter_tags": [
+    "undercity",
+    "resistance",
+    "risk-med",
+    "rising",
+    "event-season1"
+  ],
+  "choices": [
+    {
+      "choice_id": "prove_authenticity",
+      "label": "Use Resolve to prove your commitment to preserving their authentic words.",
+      "requires_stats": ["resolve"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["resolve"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You convince the organizer of your sincerity, and they share their full perspective. Their testimony reveals the resistance's true motives and actions, adding crucial context to the Collapse timeline.",
+        "partial_success": "You gain partial trust, and the organizer shares some information but holds back the most sensitive details. Their perspective is helpful but incomplete.",
+        "failure": "The organizer does not trust your commitment and refuses to share their perspective. Their testimony remains locked, and you lose access to valuable resistance insights."
+      }
+    },
+    {
+      "choice_id": "show_evidence",
+      "label": "Use Focus to show evidence that you have preserved other authentic records.",
+      "requires_stats": ["focus"],
+      "requires_items": [],
+      "hints": {
+        "difficulty": "normal",
+        "primary_stats": ["focus"],
+        "risk": "med"
+      },
+      "results": {
+        "success": "You demonstrate your track record of preserving authentic records, and the organizer trusts your methods. They share their full testimony, confident that their words will not be altered.",
+        "partial_success": "You show some evidence of authenticity, but the organizer remains cautious. They share part of their testimony but keep the most critical details private.",
+        "failure": "Your evidence is not convincing enough, and the organizer remains skeptical. They refuse to share their perspective, and you lose the opportunity to hear their side of the story."
+      }
+    }
+  ]
+}
+
